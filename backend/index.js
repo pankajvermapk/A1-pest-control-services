@@ -25,9 +25,13 @@ if (!process.env.MONGO_URI) {
   process.exit(1);
 }
 
-// Connect DB + Start server
-mongoose
-  .connect(process.env.MONGO_URI)
+const connectDB = () => mongoose.connection.readyState
+  ? Promise.resolve()
+  : mongoose.connect(process.env.MONGO_URI);
+
+if (require.main === module) {
+  // Connect DB + Start server
+  connectDB()
   .then(() => {
     console.log('MongoDB Connected ✅');
     app.listen(process.env.PORT || 5000, () =>
@@ -35,3 +39,8 @@ mongoose
     );
   })
   .catch((err) => console.error('DB Error:', err));
+} else {
+  connectDB().catch((err) => console.error('DB Error:', err));
+}
+
+module.exports = app;
