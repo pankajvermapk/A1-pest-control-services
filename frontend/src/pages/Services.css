@@ -1,0 +1,86 @@
+.page-hero {
+  background: linear-gradient(135deg, var(--green-dark), var(--green));
+  color: white;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.page-hero h1 { font-size: 2.2rem; font-weight: 800; margin-bottom: 10px; }
+.page-hero p { font-size: 1.05rem; opacity: 0.9; }
+
+.services-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.service-detail-card { border: 1.5px solid var(--gray-200); }
+
+.sdc-header {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.sdc-icon { font-size: 3rem; }
+
+.sdc-header h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  margin-bottom: 6px;
+}
+
+.sdc-header p { color: var(--gray-600); }
+
+.sdc-body {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 32px;
+}
+
+.sdc-features h4, .sdc-pricing h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--gray-800);
+}
+
+.sdc-features ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sdc-features ul li { color: var(--gray-600); font-size: 0.95rem; }
+
+.sdc-pricing {
+  background: var(--gray-50);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.sdc-pricing > div {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.sdc-pricing > div span { color: var(--gray-600); font-size: 0.9rem; }
+.sdc-pricing > div strong { color: var(--green); font-size: 1.05rem; }
+
+.loading {
+  text-align: center;
+  padding: 80px;
+  font-size: 1.2rem;
+  color: var(--gray-600);
+}
+
+@media (max-width: 768px) {
+  .sdc-body { grid-template-columns: 1fr; }
+}

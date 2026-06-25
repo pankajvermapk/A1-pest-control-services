@@ -1,0 +1,108 @@
+.booking-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 32px;
+  align-items: start;
+}
+
+.booking-form h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  margin-bottom: 16px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--gray-800);
+  margin-bottom: 6px;
+}
+
+.booking-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.info-card {
+  border: 1.5px solid var(--gray-200);
+}
+
+.info-card h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gray-800);
+  margin-bottom: 10px;
+}
+
+.phone-link {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--green);
+  margin-bottom: 4px;
+}
+
+.info-card ol {
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.info-card ol li { font-size: 0.9rem; color: var(--gray-600); }
+
+.guarantee {
+  background: #e8f5e9;
+  border-color: var(--green-light);
+}
+
+.guarantee p { color: var(--green-dark); }
+
+/* Success */
+.booking-success {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.success-card {
+  max-width: 500px;
+  text-align: center;
+}
+
+.success-icon { font-size: 4rem; margin-bottom: 16px; }
+
+.success-card h2 {
+  font-size: 1.8rem;
+  color: var(--green-dark);
+  margin-bottom: 16px;
+}
+
+.success-card p {
+  color: var(--gray-600);
+  margin-bottom: 10px;
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .booking-layout { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .form-row { grid-template-columns: 1fr; }
+}
